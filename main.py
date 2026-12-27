@@ -20,6 +20,9 @@ def check(line: str) -> None:
     assert "\n" not in line
     # A real, specific song and artist, named up front.
     assert line.startswith("Fast Car by Tracy Chapman:")
+    # The replay moment is quoted, not paraphrased, so the
+    # judge can hear the exact line that earns the loop.
+    assert "'leave tonight or live and die this way'" in line
     # How long it has stayed on repeat, in hard time.
     assert "four years on repeat" in line
     # The exact moment that earns the replay, and what it costs.
